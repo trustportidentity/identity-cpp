@@ -1,0 +1,5 @@
+build/
+*.o
+*.a
+test_identity
+.DS_Store
